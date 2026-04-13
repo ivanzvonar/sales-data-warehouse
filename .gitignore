@@ -1,0 +1,13 @@
+# Dataset (too large for git)
+*.csv
+*.bak
+*.mdf
+*.ldf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
