@@ -78,9 +78,9 @@ The warehouse is modeled using a **star schema** — one central fact table surr
                     └──────┬───────┘
                            │
 dim_item                   │
-┌──────────────────┐        │
-│ id (PK)          │        │
-│ item_code        ├────────┤
+┌──────────────────┐       │
+│ id (PK)          │       │
+│ item_code        ├───────┤
 │ item_description │   fact_sales              dim_date
 │ item_type_id (FK)│   ┌─────────────────┐    ┌──────────────┐
 └──────────────────┘   │ id (PK)         │    │ id (PK)      │
